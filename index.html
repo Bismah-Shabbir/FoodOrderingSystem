@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Foodie Hub — Pizza &amp; Burgers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <a href="index.html" class="brand">🍕 Foodie<span>Hub</span></a>
+    <nav class="nav-links">
+      <a href="#menu">Menu</a>
+      <a href="admin.html">Admin</a>
+      <button class="cart-btn" id="openCartBtn">
+        Cart
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-eyebrow">Hot &amp; Fresh — Delivered Fast</div>
+      <h1>Pizza &amp; Burgers, <em>made your way</em></h1>
+      <p>Hand-tossed pizzas and juicy burgers in small, medium &amp; large sizes. Pick your favorite, add it to the cart and we'll fire up the kitchen.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">View Menu</a>
+        <a href="admin.html" class="btn btn-outline">Admin Panel</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu-section" id="menu">
+    <div class="menu-heading">
+      <div>
+        <div class="eyebrow">Today's Menu</div>
+        <h2>Choose your favorite</h2>
+      </div>
+      <div class="category-tabs">
+        <button class="tab-btn active" data-cat="all">All</button>
+        <button class="tab-btn" data-cat="pizza">Pizza</button>
+        <button class="tab-btn" data-cat="burger">Burgers</button>
+      </div>
+    </div>
+
+    <div class="menu-grid" id="menuGrid">
+      <!-- food cards injected by app.js -->
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    Foodie Hub &copy; 2026 — Built with JSON Server. Visit the <a href="admin.html">Admin Panel</a> to manage menu &amp; orders.
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="ticket" id="ticketBody">
+      <div class="ticket-head">
+        <h2>Your Order</h2>
+        <button class="ticket-close" id="closeCartBtn">&times;</button>
+      </div>
+      <div id="cartItemsWrap">
+        <p class="ticket-empty">Your cart is empty. Add something tasty!</p>
+      </div>
+    </div>
+    <div class="ticket-footer">
+      <div class="ticket-total" id="ticketTotal" style="display:none;">
+        <span>Total</span>
+        <span id="cartTotal">Rs. 0</span>
+      </div>
+      <button class="btn btn-primary" id="placeOrderBtn">Place Order</button>
+    </div>
+  </aside>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
